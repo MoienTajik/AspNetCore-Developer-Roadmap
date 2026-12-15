@@ -57,7 +57,7 @@ If you like or are using this project to learn or start your solution, please gi
    - [C#](https://www.pluralsight.com/paths/c-10)
    - [.NET 10](https://devblogs.microsoft.com/dotnet/announcing-dotnet-10)
    - [.NET CLI](https://docs.microsoft.com/dotnet/core/tools)
-   - [StyleCop rules](https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/DOCUMENTATION.md)
+   - [StyleCop rules](https://dotnetanalyzers.github.io/StyleCopAnalyzers)
 
 3. SQL Fundamentals
    - Tutorials 📚
